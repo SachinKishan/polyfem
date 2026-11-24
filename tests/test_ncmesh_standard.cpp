@@ -84,9 +84,6 @@ namespace
 		utils::apply_common_params(args);
 		args["/output/log/level"_json_pointer] = "error";
 
-		if (!varform::uses_varform_state(args, io::FileSystemIO(json_file)))
-			return {relative_path, Outcome::Skip, "formulation not on the VarForm/State path (legacy-only, e.g. Navier-Stokes/FSI)"};
-
 		State state;
 		try
 		{

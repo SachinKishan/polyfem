@@ -16,6 +16,6 @@ CPMDeclarePackage(eigen NAME eigen GIT_REPOSITORY https://eigen.googlesource.com
 CPMAddPackage(
     NAME polysolve
     GITHUB_REPOSITORY polyfem/polysolve
-    GIT_TAG 621e8fb3889717a33c4fa33a608052e9d7459e63
+    GIT_TAG 2c110641867c01de40418b56f2586f590c17c862
     PATCHES "${CMAKE_CURRENT_LIST_DIR}/polysolve.patch"
 )
